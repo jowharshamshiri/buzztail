@@ -16,6 +16,8 @@ of 0xffffffff. The checksum of no bytes is 0, and that of the ASCII text `123456
   `specs/Crc32.antt`: each step shifts the reflected register one bit to the right and folds the
   polynomial in when that bit was set, eight steps a byte.
 - `lemmas/Bounds.antt`: the model's checksum of a list of bytes is below 2^32.
+- `checksum` does nothing beside giving its result but allocate (`specs/Allows.antt`), so a crate
+  that proves such a limit of itself can call it.
 
 Every proof was checked by the Rattle toolchain 0.3.58, under the trust assumptions
 of that toolchain's proof report. A CRC detects accidental changes only: it authenticates nothing. This is

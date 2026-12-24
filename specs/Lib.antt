@@ -7,3 +7,6 @@ pub from Rattle.buzztail.specs.Crc32 use AreBytes, checksum, fold, polynomial, s
 
 -- What the model gives: the checksum of bytes is a 32-bit value.
 pub mod Lemmas
+
+-- What the functions may do beside giving their results.
+pub mod Allows
