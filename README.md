@@ -25,6 +25,6 @@ of 0xffffffff. The checksum of no bytes is 0, and that of the ASCII text `123456
 - `checksum` does nothing beside giving its result but allocate (`specs/Allows.antt`), so a crate
   that proves such a limit of itself can call it.
 
-Every proof was checked by the Rattle toolchain 0.3.58, under the trust assumptions
+Every proof was checked by the Rattle toolchain 0.27.376, under the trust assumptions
 of that toolchain's proof report. A CRC detects accidental changes only: it authenticates nothing. This is
 not a production-safety guarantee.

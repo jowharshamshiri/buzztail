@@ -5,7 +5,7 @@
 //! an initial value of 0xffffffff and a final XOR with 0xffffffff. Each function is proved to compute
 //! the bitwise reference model of `specs/Lib.antt`, one bit at a time.
 
-#![targets("x86_64-linux")]
+#![targets("x86_64-linux", "aarch64-macos")]
 
 /// The reflected generator polynomial.
 const POLYNOMIAL: u32 = 0xedb8_8320;

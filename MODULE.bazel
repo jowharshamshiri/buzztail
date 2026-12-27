@@ -3,9 +3,9 @@
 
 module(name = "can.buzztail")
 
-bazel_dep(name = "rattle", version = "0.3.58")
+bazel_dep(name = "rattle", version = "0.27.376")
 local_path_override(
     module_name = "rattle",
     path = ".rack/toolchain/rattle",
 )
-# rack-generated sha256:5d565e7215a09dabd6e0498a2160bebc1c56e28f94652b0e2b3afca2333653ba
+# rack-generated sha256:2ddcbb320fe53ccfa4cd1128e930f73f5478b53934f7f57890c08e4317a4129c
