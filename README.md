@@ -2,6 +2,12 @@
 
 CRC-32/ISO-HDLC, the checksum of zlib, PNG and Ethernet, written in Rattle.
 
+Add it to a [rack](https://rattlerack.com) project:
+
+```sh
+rack add buzztail
+```
+
 ```rattle
 pub fn checksum(bytes: &[u8]) -> u32
 ```
